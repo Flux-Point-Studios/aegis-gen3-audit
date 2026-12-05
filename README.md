@@ -1,9 +1,13 @@
 # Aegis generation-3 validators: audit snapshot
 
-The `contracts/` tree of `Flux-Point-Studios/aegis-parametric-insurance` at
-commit `e301a1be799ce1d066cb0b981b5048948827cec1` (tag `g3-freeze-2026-12-04`). It is reduced to the modules
-the in-scope validators and their tests depend on. Paths and line numbers
-match that commit, so `contracts/x.ak:N` here is the same line there.
+The `contracts/` tree of Aegis's development repository at commit
+`e301a1be799ce1d066cb0b981b5048948827cec1` (tag `g3-freeze-2026-12-04`), the
+generation-3 code freeze. The development repository is private. Every file
+under `contracts/` here is byte-identical to the same path at that commit.
+
+It is reduced to the modules the in-scope validators and their tests depend
+on. Paths and line numbers match that commit, so `contracts/x.ak:N` here is
+the same line there.
 
 ## Build and test
 
