@@ -1,7 +1,7 @@
 # Aegis generation-3 validators: audit snapshot
 
 The `contracts/` tree of `Flux-Point-Studios/aegis-parametric-insurance` at
-commit `01f05e5653d562a6d373e57b079e07b6e17dc7c6` (tag `g3-freeze-2026-12-04`). It is reduced to the modules
+commit `e301a1be799ce1d066cb0b981b5048948827cec1` (tag `g3-freeze-2026-12-04`). It is reduced to the modules
 the in-scope validators and their tests depend on. Paths and line numbers
 match that commit, so `contracts/x.ak:N` here is the same line there.
 
